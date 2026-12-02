@@ -8,13 +8,13 @@
 <meta property="og:title" content="La Grange Montante | Holiday gîte with a private pool, Dordogne">
 <meta property="og:description" content="A converted barn gîte with a private pool in the Périgord-Limousin Regional Park, run by Tony and Gill.">
 <meta property="og:url" content="https://www.lagrangemontante.com/">
-<meta property="og:image" content="https://www.lagrangemontante.com/photos/pool-day.jpg">
+<meta property="og:image" content="https://www.lagrangemontante.com/photos/pool-area.jpg">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.lagrangemontante.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='8' fill='%236e1f2f'/%3E%3Cpath d='M6 18 17 8l11 10' stroke='%23f3eee2' stroke-width='2.2' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3Crect x='9.5' y='18' width='15' height='9' stroke='%23f3eee2' stroke-width='2.2' fill='none'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"La Grange Montante","description":"A holiday gîte in a converted barn in the Périgord-Limousin Regional Park, Dordogne, France, with a private pool. Sleeps two, up to four. Open all year.","url":"https://www.lagrangemontante.com/","image":"https://www.lagrangemontante.com/photos/pool-day.jpg","email":"info@lagrangemontante.com","telephone":"+33 6 45 85 40 41","address":{"@type":"PostalAddress","streetAddress":"Bouchardieres, Le Bourdeix","postalCode":"24300","addressCountry":"FR"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Private pool","value":true},{"@type":"LocationFeatureSpecification","name":"Free parking","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi","value":true}]}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"La Grange Montante","description":"A holiday gîte in a converted barn in the Périgord-Limousin Regional Park, Dordogne, France, with a private pool. Sleeps two, up to four. Open all year.","url":"https://www.lagrangemontante.com/","image":"https://www.lagrangemontante.com/photos/pool-area.jpg","email":"info@lagrangemontante.com","telephone":"+33 6 45 85 40 41","address":{"@type":"PostalAddress","streetAddress":"Bouchardieres, Le Bourdeix","postalCode":"24300","addressCountry":"FR"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Private pool","value":true},{"@type":"LocationFeatureSpecification","name":"Free parking","value":true},{"@type":"LocationFeatureSpecification","name":"WiFi","value":true}]}
 </script>
 <title>La Grange Montante</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -303,6 +303,45 @@
     .area-table tbody th, .area-table tbody td{padding:2px 0;border:none;}
     .area-table td.when::before{content:"How long: ";font-weight:400;color:var(--ink-soft);}
   }
+  /* videos */
+  .videos{padding:64px 0;border-bottom:1px solid var(--line);}
+  .videos-tint{background:var(--stone-50);}
+  .videos .wrap{display:grid;grid-template-columns:0.8fr 1.2fr;gap:56px;align-items:center;}
+  .videos-text{display:flex;flex-direction:column;gap:12px;}
+  .videos-text h2{font-size:clamp(1.7rem,2.6vw,2.3rem);}
+  .videos-text p{color:var(--ink-soft);max-width:36ch;}
+  .videos-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:560px;}
+  .video-card{position:relative;display:block;width:100%;padding:0;border:0;border-radius:18px;overflow:hidden;aspect-ratio:9/16;background:#1b1612;cursor:pointer;box-shadow:var(--shadow);font:inherit;color:#fff;text-align:left;}
+  .video-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .video-card:hover img{transform:scale(1.04);}
+  .vc-play{position:absolute;left:50%;top:46%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--claret-700);color:#f7f2e3;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.55);transition:transform .2s ease,background .2s ease;}
+  .vc-play svg{margin-left:4px;}
+  .video-card:hover .vc-play{transform:scale(1.08);background:var(--claret-600);}
+  .vc-meta{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 18px;background:linear-gradient(0deg,rgba(18,12,10,.78),rgba(18,12,10,0));display:flex;flex-direction:column;gap:2px;}
+  .vc-meta strong{font-family:'Fraunces',serif;font-weight:600;font-size:1.1rem;}
+  .vc-meta span{font-size:.8rem;opacity:.9;font-variant-numeric:tabular-nums;}
+  /* photo tiles + masonry gallery */
+  .g-item, .g-sq{position:relative;display:block;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--stone-100);box-shadow:var(--shadow);font:inherit;text-align:left;}
+  .g-item img{width:100%;height:auto;display:block;transition:transform .5s ease;}
+  .g-sq{aspect-ratio:1;}
+  .g-sq img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .g-item:hover img, .g-sq:hover img{transform:scale(1.03);}
+  .g-cap{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 14px;font-size:.8rem;font-weight:600;color:#fff;background:linear-gradient(0deg,rgba(20,16,10,.72),rgba(20,16,10,0));}
+  .gallery-masonry{padding-block:56px 72px;columns:3;column-gap:16px;}
+  .gallery-masonry .g-item{width:100%;margin:0 0 16px;break-inside:avoid;}
+  .area-photos{padding:8px 0 24px;}
+  .area-photos .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
+  .area-photos .g-sq{aspect-ratio:4/5;}
+  /* viewer */
+  dialog#viewer{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;overflow:visible;color:#f3eee2;}
+  dialog#viewer[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;}
+  dialog#viewer::backdrop{background:rgba(18,12,10,.9);}
+  .viewer-body{display:flex;justify-content:center;max-width:92vw;max-height:84vh;}
+  .viewer-body video, .viewer-body img{max-width:92vw;max-height:84vh;width:auto;height:auto;border-radius:14px;background:#000;display:block;}
+  .viewer-caption{margin:0;font-size:.9rem;}
+  .viewer-close{position:fixed;top:18px;right:20px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:1.7rem;line-height:1;cursor:pointer;}
+  .viewer-close:hover{background:rgba(255,255,255,.28);}
+  body:has(dialog[open]){overflow:hidden;}
   .reviews-full{padding-block:56px 72px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
   .reviews-summary{padding-block:44px;display:flex;gap:40px;flex-wrap:wrap;align-items:center;}
   .rs-score{font-family:'Fraunces',serif;font-size:3rem;font-weight:600;}
@@ -333,6 +372,11 @@
     .wrap{padding:0 20px;}
     .form-row{grid-template-columns:1fr;}
     .gallery-grid{grid-template-columns:repeat(2,1fr);}
+    .videos .wrap{grid-template-columns:1fr;gap:28px;}
+    .videos-cards{max-width:none;gap:14px;}
+    .gallery-masonry{columns:2;}
+    .area-photos .wrap{grid-template-columns:1fr 1fr;}
+    .area-photos .g-sq:first-child{grid-column:span 2;aspect-ratio:16/10;}
     .gallery-grid figure:nth-child(1){grid-column:span 2;}
   }
   @media (max-width:520px){ .page-head{min-height:440px;} }
@@ -369,7 +413,7 @@
       <p class="hero-sub">We look forward to welcoming you to our wonderful stone gîte, situated in the Périgord-Limousin Regional Park, in the Dordogne region of France.</p>
       <div class="hero-actions">
         <button class="btn-primary" data-nav="book">How to book</button>
-        <button class="btn-ghost" data-nav="gite-page">See the gîte →</button>
+        <button class="btn-ghost" data-video="photos/video/the-gite.mp4" data-poster="photos/video/the-gite-poster.jpg" data-title="The gîte">▶ Watch the video</button>
       </div>
       <div class="hero-meta">
         <div><strong>2–4</strong>guests</div>
@@ -378,8 +422,30 @@
       </div>
     </div>
     <div class="hero-photo">
-      <img decoding="sync" width="1400" height="1050" src="photos/pool-day.jpg" alt="The private pool and garden at La Grange Montante on a summer afternoon">
-      <span class="caption-chip">The pool, seen from the garden</span>
+      <img decoding="sync" width="1600" height="1200" src="photos/pool-area.jpg" alt="The pool and sun terrace with straw umbrellas, seen from above">
+      <span class="caption-chip">The pool area</span>
+    </div>
+  </section>
+
+  <section class="videos ">
+    <div class="wrap">
+      <div class="videos-text">
+        <span class="eyebrow">Take a look around</span>
+        <h2>Come on in</h2>
+        <p>Have a look around our gîte and the pool.</p>
+      </div>
+      <div class="videos-cards">
+          <button class="video-card" type="button" data-video="photos/video/the-gite.mp4" data-poster="photos/video/the-gite-poster.jpg" data-title="The gîte" aria-label="Play video: The gîte, 2:30">
+            <img decoding="async" loading="lazy" width="540" height="960" src="photos/video/the-gite-poster.jpg" alt="">
+            <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="vc-meta"><strong>The gîte</strong><span>Video, 2:30</span></span>
+          </button>
+          <button class="video-card" type="button" data-video="photos/video/the-pool.mp4" data-poster="photos/video/the-pool-poster.jpg" data-title="The pool" aria-label="Play video: The pool, 0:23">
+            <img decoding="async" loading="lazy" width="540" height="960" src="photos/video/the-pool-poster.jpg" alt="">
+            <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="vc-meta"><strong>The pool</strong><span>Video, 0:23</span></span>
+          </button>
+      </div>
     </div>
   </section>
 
@@ -429,7 +495,7 @@
       </div>
       <div class="photo-pair">
         <figure><img decoding="sync" width="1400" height="1050" src="photos/mezzanine.jpg" alt="Wood-beamed lounge with the mezzanine bedroom above"><figcaption>Lounge and mezzanine bedroom</figcaption></figure>
-        <figure><img decoding="sync" width="1400" height="1050" src="photos/pool-night.jpg" alt="The pool lit up in the evening beside the sun loungers"><figcaption>Exclusive use of the pool, day or night</figcaption></figure>
+        <figure><img decoding="sync" width="1600" height="1200" src="photos/ready-for-a-dip.jpg" alt="Two sun loungers beside the pool under straw umbrellas"><figcaption>Exclusive use of the pool during your stay</figcaption></figure>
       </div>
     </div>
   </section>
@@ -449,7 +515,7 @@
         <button class="btn-ghost" data-nav="area" style="margin-top:18px;">Discover the area →</button>
       </div>
       <div class="place-map">
-        <img decoding="sync" width="1400" height="1050" src="photos/market-produce.jpg" alt="Fresh vegetables and pastries from the local markets">
+        <img decoding="sync" width="1600" height="1200" src="photos/piegut-market.jpg" alt="The Wednesday market in Piégut">
       </div>
     </div>
   </section>
@@ -501,7 +567,7 @@
       <h1 style="margin-top:10px;">France has been our home since 2019…</h1>
       <p>We have the pleasure of calling this corner of the Dordogne our home.</p>
       </div>
-      <figure class="ph-photo"><img decoding="sync" width="1400" height="1050" src="photos/entrance.jpg" alt="The stone entrance to the gîte"></figure>
+      <figure class="ph-photo"><img decoding="sync" width="1600" height="1200" src="photos/garden.jpg" alt="The garden at La Grange Montante"></figure>
     </div>
   </section>
 
@@ -554,7 +620,7 @@
       <h1 style="margin-top:10px;">The gîte</h1>
       <p>Our well-equipped stone gîte, with its own private pool.</p>
       </div>
-      <figure class="ph-photo"><img decoding="sync" width="1400" height="1050" src="photos/pool-day.jpg" alt="The pool and garden in daylight"></figure>
+      <figure class="ph-photo"><img decoding="sync" width="1600" height="1200" src="photos/pool-and-garden.jpg" alt="The pool and garden seen from above, with the gravel drive curving past"></figure>
     </div>
   </section>
 
@@ -587,6 +653,28 @@
     </div>
   </section>
 
+  <section class="videos videos-tint">
+    <div class="wrap">
+      <div class="videos-text">
+        <span class="eyebrow">Watch</span>
+        <h2>Take a look around</h2>
+        <p>A walk around the gîte, and a look at the pool.</p>
+      </div>
+      <div class="videos-cards">
+          <button class="video-card" type="button" data-video="photos/video/the-gite.mp4" data-poster="photos/video/the-gite-poster.jpg" data-title="The gîte" aria-label="Play video: The gîte, 2:30">
+            <img decoding="async" loading="lazy" width="540" height="960" src="photos/video/the-gite-poster.jpg" alt="">
+            <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="vc-meta"><strong>The gîte</strong><span>Video, 2:30</span></span>
+          </button>
+          <button class="video-card" type="button" data-video="photos/video/the-pool.mp4" data-poster="photos/video/the-pool-poster.jpg" data-title="The pool" aria-label="Play video: The pool, 0:23">
+            <img decoding="async" loading="lazy" width="540" height="960" src="photos/video/the-pool-poster.jpg" alt="">
+            <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="vc-meta"><strong>The pool</strong><span>Video, 0:23</span></span>
+          </button>
+      </div>
+    </div>
+  </section>
+
   <section class="gite-gallery">
     <div class="wrap">
       <div class="section-head">
@@ -594,10 +682,14 @@
         <h2>See our gîte</h2>
       </div>
       <div class="gg-grid">
-        <figure><img decoding="sync" width="1400" height="1050" src="photos/entrance.jpg" alt="The main entrance to the gîte"><figcaption>The Main Entrance</figcaption></figure>
-        <figure><img decoding="sync" width="1400" height="1050" src="photos/mezzanine.jpg" alt="Lounge and mezzanine level"><figcaption>Lounge / Mezzanine</figcaption></figure>
-        <figure><img decoding="sync" width="1400" height="1050" src="photos/pool-day.jpg" alt="The pool in daylight"><figcaption>Pool</figcaption></figure>
-        <figure><img decoding="sync" width="1400" height="1050" src="photos/pool-night.jpg" alt="The pool and seating area in the evening"><figcaption>Pool / Seating area</figcaption></figure>
+        <button class="g-sq" type="button" data-lightbox="photos/entrance.jpg" data-caption="The Main Entrance"><img decoding="async" loading="lazy" width="1400" height="1050" src="photos/entrance.jpg" alt="The main entrance to the gîte"><span class="g-cap">The Main Entrance</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/mezzanine.jpg" data-caption="Lounge / Mezzanine"><img decoding="async" loading="lazy" width="1400" height="1050" src="photos/mezzanine.jpg" alt="The lounge with the mezzanine bedroom above"><span class="g-cap">Lounge / Mezzanine</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/gite-pergola.jpg" data-caption="Pergola"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/gite-pergola.jpg" alt="The pergola in the garden in the evening, with hydrangeas"><span class="g-cap">Pergola</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/pool-area.jpg" data-caption="The pool area"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/pool-area.jpg" alt="The pool and sun terrace seen from above"><span class="g-cap">The pool area</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/poolside.jpg" data-caption="Poolside!"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/poolside.jpg" alt="A sun lounger beside the pool, with a palm"><span class="g-cap">Poolside!</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/ready-for-a-dip.jpg" data-caption="Ready for a dip"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/ready-for-a-dip.jpg" alt="Two sun loungers beside the pool under straw umbrellas"><span class="g-cap">Ready for a dip</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/pool-and-garden.jpg" data-caption="The pool and garden"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/pool-and-garden.jpg" alt="The pool and garden seen from above"><span class="g-cap">The pool and garden</span></button>
+        <button class="g-sq" type="button" data-lightbox="photos/pool-night.jpg" data-caption="Pool / Seating area"><img decoding="async" loading="lazy" width="1400" height="1050" src="photos/pool-night.jpg" alt="The pool lit up in the evening beside the sun loungers"><span class="g-cap">Pool / Seating area</span></button>
       </div>
     </div>
   </section>
@@ -640,7 +732,7 @@
       <h1 style="margin-top:10px;">Discover the area</h1>
       <p>Whilst we are situated in a quiet hamlet, we are close to local amenities.</p>
       </div>
-      <figure class="ph-photo"><img decoding="sync" width="1400" height="1050" src="photos/market-produce.jpg" alt="Fresh vegetables and pastries from the local markets"></figure>
+      <figure class="ph-photo"><img decoding="sync" width="1600" height="1200" src="photos/perigueux-market.jpg" alt="The market in Périgueux with the cathedral behind"></figure>
     </div>
   </section>
 
@@ -648,6 +740,14 @@
     <div class="wrap">
       <p>If you choose a quiet relaxing break, there are many miles of footpaths and bridle-ways (chemins) literally outside your door. There is a large lake nearby that you can walk round, and even get a coffee (or something stronger!) afterwards.</p>
       <p>For those who wish to be more active, there are the following places to visit.</p>
+    </div>
+  </section>
+
+  <section class="area-photos">
+    <div class="wrap">
+      <button class="g-sq" type="button" data-lightbox="photos/brantome.jpg" data-caption="Brantôme"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/brantome.jpg" alt="The River Dronne at Brantôme, with an old bridge and a riverside restaurant"><span class="g-cap">Brantôme</span></button>
+      <button class="g-sq" type="button" data-lightbox="photos/perigueux.jpg" data-caption="Périgueux"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/perigueux.jpg" alt="A cobbled street of shops in Périgueux"><span class="g-cap">Périgueux</span></button>
+      <button class="g-sq" type="button" data-lightbox="photos/piegut-market.jpg" data-caption="The market in Piégut"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/piegut-market.jpg" alt="Stalls under bright umbrellas at the market in Piégut"><span class="g-cap">The market in Piégut</span></button>
     </div>
   </section>
 
@@ -818,16 +918,45 @@
       <h1 style="margin-top:10px;">The gîte, the pool, and the life around it</h1>
       <p>A few real corners of La Grange Montante and the market life nearby.</p>
       </div>
-      <figure class="ph-photo"><img decoding="sync" width="1400" height="1050" src="photos/mezzanine.jpg" alt="The lounge and mezzanine bedroom"></figure>
+      <figure class="ph-photo"><img decoding="sync" width="1600" height="1200" src="photos/pool-area.jpg" alt="The pool and sun terrace with straw umbrellas"></figure>
     </div>
   </section>
-  <div class="wrap gallery-grid">
-    <figure><img decoding="sync" width="1400" height="1050" src="photos/pool-day.jpg" alt="The pool by day, surrounded by lawn and trees"><figcaption>The pool, by day</figcaption></figure>
-    <figure><img decoding="sync" width="1400" height="1050" src="photos/pool-night.jpg" alt="The pool lit blue in the evening beside loungers"><figcaption>Evenings by the pool</figcaption></figure>
-    <figure><img decoding="sync" width="1400" height="1050" src="photos/mezzanine.jpg" alt="Wood-beamed lounge with mezzanine bedroom above"><figcaption>Lounge &amp; mezzanine</figcaption></figure>
-    <figure><img decoding="sync" width="1400" height="1050" src="photos/entrance.jpg" alt="Stone entrance with wooden door and shutters"><figcaption>The entrance</figcaption></figure>
-    <figure><img decoding="sync" width="1400" height="1050" src="photos/market-produce.jpg" alt="Fresh vegetables and pastries from the local market"><figcaption>Fresh produce from the local markets</figcaption></figure>
-    <figure><img decoding="sync" width="1400" height="1050" src="photos/market-stall.jpg" alt="A market stall of onions and garlic"><figcaption>A local market stall</figcaption></figure>
+  <section class="videos ">
+    <div class="wrap">
+      <div class="videos-text">
+        <span class="eyebrow">Watch</span>
+        <h2>Take a look around</h2>
+        <p>A walk around the gîte, and a look at the pool.</p>
+      </div>
+      <div class="videos-cards">
+          <button class="video-card" type="button" data-video="photos/video/the-gite.mp4" data-poster="photos/video/the-gite-poster.jpg" data-title="The gîte" aria-label="Play video: The gîte, 2:30">
+            <img decoding="async" loading="lazy" width="540" height="960" src="photos/video/the-gite-poster.jpg" alt="">
+            <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="vc-meta"><strong>The gîte</strong><span>Video, 2:30</span></span>
+          </button>
+          <button class="video-card" type="button" data-video="photos/video/the-pool.mp4" data-poster="photos/video/the-pool-poster.jpg" data-title="The pool" aria-label="Play video: The pool, 0:23">
+            <img decoding="async" loading="lazy" width="540" height="960" src="photos/video/the-pool-poster.jpg" alt="">
+            <span class="vc-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+            <span class="vc-meta"><strong>The pool</strong><span>Video, 0:23</span></span>
+          </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap gallery-masonry">
+    <button class="g-item" type="button" data-lightbox="photos/pool-area.jpg" data-caption="The pool area"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/pool-area.jpg" alt="The pool and sun terrace seen from above"><span class="g-cap">The pool area</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/ready-for-a-dip.jpg" data-caption="Ready for a dip"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/ready-for-a-dip.jpg" alt="Two sun loungers beside the pool under straw umbrellas"><span class="g-cap">Ready for a dip</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/poolside.jpg" data-caption="Poolside!"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/poolside.jpg" alt="A sun lounger beside the pool, with a palm"><span class="g-cap">Poolside!</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/pool-and-garden.jpg" data-caption="The pool and garden"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/pool-and-garden.jpg" alt="The pool and garden seen from above"><span class="g-cap">The pool and garden</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/garden.jpg" data-caption="The garden"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/garden.jpg" alt="Lawn and flower beds in the garden"><span class="g-cap">The garden</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/gite-pergola.jpg" data-caption="The gîte pergola"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/gite-pergola.jpg" alt="The pergola in the garden in the evening, with hydrangeas"><span class="g-cap">The gîte pergola</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/pool-night.jpg" data-caption="Evenings by the pool"><img decoding="async" loading="lazy" width="1400" height="1050" src="photos/pool-night.jpg" alt="The pool lit up in the evening"><span class="g-cap">Evenings by the pool</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/mezzanine.jpg" data-caption="Lounge and mezzanine"><img decoding="async" loading="lazy" width="1400" height="1050" src="photos/mezzanine.jpg" alt="Wood-beamed lounge with the mezzanine bedroom above"><span class="g-cap">Lounge and mezzanine</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/entrance.jpg" data-caption="The entrance"><img decoding="async" loading="lazy" width="1400" height="1050" src="photos/entrance.jpg" alt="The stone entrance with its wooden door and shutters"><span class="g-cap">The entrance</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/piegut-market.jpg" data-caption="The market in Piégut"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/piegut-market.jpg" alt="Stalls under bright umbrellas at the market in Piégut"><span class="g-cap">The market in Piégut</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/perigueux-market.jpg" data-caption="The fruit and vegetable market in Périgueux"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/perigueux-market.jpg" alt="The market in Périgueux with the cathedral behind"><span class="g-cap">The fruit and vegetable market in Périgueux</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/perigueux.jpg" data-caption="Périgueux"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/perigueux.jpg" alt="A cobbled street of shops in Périgueux"><span class="g-cap">Périgueux</span></button>
+    <button class="g-item" type="button" data-lightbox="photos/brantome.jpg" data-caption="Brantôme"><img decoding="async" loading="lazy" width="1200" height="1600" src="photos/brantome.jpg" alt="The River Dronne at Brantôme, with an old bridge and a riverside restaurant"><span class="g-cap">Brantôme</span></button>
   </div>
 </main>
 
@@ -841,7 +970,7 @@
       <h1 style="margin-top:10px;">Guest reviews</h1>
       <p>In addition to some of the wonderful comments shown here that we have received directly from our guests, please read the comments that have been posted on other booking sites.</p>
       </div>
-      <figure class="ph-photo"><img decoding="sync" width="1400" height="1050" src="photos/pool-day.jpg" alt="The pool and garden in daylight"></figure>
+      <figure class="ph-photo"><img decoding="sync" width="1600" height="1200" src="photos/ready-for-a-dip.jpg" alt="Two sun loungers beside the pool under straw umbrellas"></figure>
     </div>
   </section>
 
@@ -894,6 +1023,12 @@
   </section>
 </main>
 
+<dialog id="viewer" aria-label="Photo and video viewer">
+  <button class="viewer-close" type="button" aria-label="Close">&times;</button>
+  <div class="viewer-body"></div>
+  <p class="viewer-caption"></p>
+</dialog>
+
 <footer class="site">
   <div class="wrap">
     <div class="brand">La Grange Montante</div>
@@ -917,6 +1052,25 @@
     if(document.fonts&&document.fonts.load){
       Promise.all(['400 24px Fraunces','500 24px Fraunces','600 24px Fraunces','italic 400 20px Fraunces','italic 500 20px Fraunces','400 16px Karla','500 16px Karla','600 16px Karla','700 16px Karla'].map(function(f){return document.fonts.load(f);})).then(release,release);
     } else release();
+  })();
+</script>
+<script>
+  (function(){
+    var dlg=document.getElementById('viewer'); if(!dlg||typeof dlg.showModal!=='function') return;
+    var body=dlg.querySelector('.viewer-body'), cap=dlg.querySelector('.viewer-caption');
+    function show(node,caption){ body.innerHTML=''; body.appendChild(node); cap.textContent=caption||''; dlg.showModal(); }
+    dlg.addEventListener('close',function(){ var v=body.querySelector('video'); if(v){ v.pause(); v.removeAttribute('src'); v.load(); } body.innerHTML=''; });
+    dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
+    dlg.querySelector('.viewer-close').addEventListener('click',function(){ dlg.close(); });
+    document.addEventListener('click',function(e){
+      var t=e.target.closest('[data-video],[data-lightbox]'); if(!t) return;
+      if(t.hasAttribute('data-video')){
+        var v=document.createElement('video'); v.controls=true; v.autoplay=true; v.playsInline=true; v.preload='auto';
+        v.poster=t.getAttribute('data-poster')||''; v.src=t.getAttribute('data-video'); show(v,t.getAttribute('data-title'));
+      } else {
+        var im=document.createElement('img'); im.src=t.getAttribute('data-lightbox'); im.alt=t.getAttribute('data-caption')||''; show(im,t.getAttribute('data-caption'));
+      }
+    });
   })();
 </script>
 <script>
