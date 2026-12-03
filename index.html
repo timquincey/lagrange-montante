@@ -1,3 +1,6 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -30,15 +33,11 @@
     --stone-100:#eae2ce;
     --band:#f3eee2;
     --accent-text:#44627a;
-    --stone-200:#d9cdae;
     --stone-400:#a99a77;
-    --walnut-700:#5b4530;
-    --walnut-900:#3a2c1e;
     --claret-600:#85293b;
     --claret-700:#6e1f2f;
     --claret-text:#6e1f2f;
     --sky-500:#6f93a8;
-    --sky-700:#4d6c7e;
     --ink:#2c2620;
     --ink-soft:#6b5f4f;
     --paper:#faf7ef;
@@ -49,13 +48,13 @@
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
       --paper:#211c17; --card:#2a231c; --ink:#efe7d8; --ink-soft:#c3b6a0;
-      --stone-50:#2a231c; --stone-100:#332b22; --band:#332b22; --accent-text:#9dbdd1; --claret-700:#8c2b3f; --claret-600:#a3364b; --claret-text:#e8a9b6; --stone-200:#443a2e; --stone-400:#8a7a60;
+      --stone-50:#2a231c; --stone-100:#332b22; --band:#332b22; --accent-text:#9dbdd1; --claret-700:#8c2b3f; --claret-600:#a3364b; --claret-text:#e8a9b6; --stone-400:#8a7a60;
       --line: rgba(239,231,216,0.14); --shadow: 0 18px 40px -22px rgba(0,0,0,0.6);
     }
   }
   :root[data-theme="dark"]{
     --paper:#211c17; --card:#2a231c; --ink:#efe7d8; --ink-soft:#c3b6a0;
-    --stone-50:#2a231c; --stone-100:#332b22; --band:#332b22; --accent-text:#9dbdd1; --claret-700:#8c2b3f; --claret-600:#a3364b; --claret-text:#e8a9b6; --stone-200:#443a2e; --stone-400:#8a7a60;
+    --stone-50:#2a231c; --stone-100:#332b22; --band:#332b22; --accent-text:#9dbdd1; --claret-700:#8c2b3f; --claret-600:#a3364b; --claret-text:#e8a9b6; --stone-400:#8a7a60;
     --line: rgba(239,231,216,0.14); --shadow: 0 18px 40px -22px rgba(0,0,0,0.6);
   }
 
@@ -83,7 +82,6 @@
   .navlinks button:focus-visible{outline:2px solid var(--sky-500);outline-offset:4px;border-radius:2px;}
   .nav-cta{font-size:0.88rem;font-weight:700;padding:10px 18px;border-radius:999px;background:var(--claret-700);color:#f4efe3;text-decoration:none;white-space:nowrap;box-shadow:var(--shadow);border:none;cursor:pointer;}
   .nav-cta:hover{background:var(--claret-600);}
-  .nav-mobile-toggle{display:none;}
 
   .eyebrow{font-size:0.78rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent-text);}
     .btn-primary{background:var(--claret-700);color:#f7f2e3;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-size:0.95rem;box-shadow:var(--shadow);transition:transform .15s ease, background .15s ease;display:inline-block;border:none;cursor:pointer;}
@@ -149,7 +147,6 @@
   .reviews-head button{font-size:0.9rem;font-weight:700;color:var(--accent-text);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px;background:none;border-top:none;border-left:none;border-right:none;cursor:pointer;font-family:inherit;}
   .r-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
   .r-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;}
-  .r-stars{color:var(--sky-700);font-size:0.85rem;letter-spacing:0.14em;}
   .r-card p{font-size:0.98rem;color:var(--ink);font-style:italic;font-family:'Fraunces',serif;font-weight:400;line-height:1.5;}
   .r-card footer{font-size:0.82rem;color:var(--ink-soft);font-weight:600;}
 
@@ -184,13 +181,12 @@
   .frame{margin:0 0 20px;position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:var(--stone-100);}
   .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
   .about-grid > .wrap{display:grid;grid-template-columns:1.1fr 0.9fr;gap:56px;align-items:start;}
+  .story-photo{padding:56px 0 72px;}
+  .story-photo-frame{margin:0;border-radius:18px;overflow:hidden;aspect-ratio:21/9;box-shadow:var(--shadow);background:var(--stone-100);}
+  .story-photo-frame img{width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block;}
   .about-copy{display:flex;flex-direction:column;gap:18px;}
   .about-copy p{color:var(--ink-soft);font-size:1.02rem;}
   .about-copy h2{font-size:1.5rem;}
-  .residents{display:flex;gap:18px;padding-block:56px;flex-wrap:wrap;}
-  .resident-card{flex:1;min-width:200px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px;}
-  .resident-card strong{font-family:'Fraunces',serif;font-size:1.1rem;}
-  .resident-card span{font-size:0.9rem;color:var(--ink-soft);}
 
   /* ---------- GITE PAGE ---------- */
   .gite-layout{padding:64px 0;border-bottom:1px solid var(--line);}
@@ -210,13 +206,6 @@
   .gg-grid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);}
   .gg-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:0.8rem;font-weight:600;color:#fff;background:linear-gradient(0deg, rgba(20,16,10,0.72), rgba(20,16,10,0));}
   .pricing{padding:64px 0;border-bottom:1px solid var(--line);}
-  table.price-table{width:100%;border-collapse:collapse;font-size:0.94rem;}
-  table.price-table caption{text-align:left;margin-bottom:16px;}
-  .price-scroll{overflow-x:auto;border:1px solid var(--line);border-radius:16px;}
-  table.price-table th, table.price-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;}
-  table.price-table thead th{background:var(--stone-50);font-family:'Fraunces',serif;font-weight:600;color:var(--ink);}
-  table.price-table td{color:var(--ink-soft);font-variant-numeric:tabular-nums;}
-  table.price-table tr:last-child td{border-bottom:none;}
   .terms{list-style:none;margin:28px 0 0;padding:0;max-width:70ch;display:flex;flex-direction:column;}
   .terms li{padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink-soft);font-size:0.95rem;}
   .terms li:first-child{border-top:1px solid var(--line);}
@@ -243,6 +232,10 @@
   .field label{font-size:0.82rem;font-weight:700;color:var(--ink-soft);}
   .field input, .field textarea{font-family:'Karla',sans-serif;font-size:0.95rem;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);color:var(--ink);}
   .field textarea{resize:vertical;min-height:90px;}
+  .field .opt{font-weight:400;opacity:.8;}
+  .form-note{font-size:.82rem;color:var(--ink-soft);margin:0;}
+  .form-status{margin:0;padding:12px 14px;border-radius:10px;background:var(--stone-50);border:1px solid var(--line);font-size:.9rem;color:var(--ink);}
+  .field input:user-invalid{border-color:var(--claret-text);}
   .field input::placeholder, .field textarea::placeholder{color:var(--ink-soft);opacity:0.8;}
   .field input:focus, .field textarea:focus{outline:2px solid var(--sky-500);outline-offset:1px;}
 
@@ -255,13 +248,8 @@
   .contact-item span{color:var(--ink-soft);}
 
   /* ---------- GALLERY ---------- */
-  .gallery-grid{padding-block:56px 72px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
-  .gallery-grid figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:var(--shadow);position:relative;aspect-ratio:4/3;}
-  .gallery-grid figure:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:auto;}
-  .gallery-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;font-size:0.8rem;font-weight:600;color:#fff;background:linear-gradient(0deg, rgba(20,16,10,0.72), rgba(20,16,10,0));}
 
   /* ---------- REVIEWS PAGE ---------- */
-  .reviews-note{color:var(--ink-soft);font-size:0.95rem;padding-bottom:56px;margin-top:-28px;}
   .price-lead{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.3rem,2.2vw,1.7rem);line-height:1.4;color:var(--ink);max-width:36ch;margin:0 0 18px;text-wrap:balance;}
   .price-lead strong{color:var(--claret-text);font-weight:600;}
   .price-body{color:var(--ink-soft);max-width:62ch;margin:0;}
@@ -343,10 +331,6 @@
   .viewer-close:hover{background:rgba(255,255,255,.28);}
   body:has(dialog[open]){overflow:hidden;}
   .reviews-full{padding-block:56px 72px;display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
-  .reviews-summary{padding-block:44px;display:flex;gap:40px;flex-wrap:wrap;align-items:center;}
-  .rs-score{font-family:'Fraunces',serif;font-size:3rem;font-weight:600;}
-  .rs-meta{display:flex;flex-direction:column;gap:4px;}
-  .rs-meta .r-stars{font-size:1.1rem;}
 
   @media (max-width:920px){
     .hero{grid-template-columns:1fr;}
@@ -363,6 +347,7 @@
     .highlights .section-head p{grid-column:1;grid-row:auto;}
     .contact-grid{grid-template-columns:1fr;gap:22px;}
     .gg-grid{grid-template-columns:repeat(2,1fr);}
+    .story-photo-frame{aspect-ratio:4/3;}
     .r-grid, .reviews-full{grid-template-columns:1fr;}
     .nav-inner{padding:14px 20px 10px;flex-wrap:wrap;row-gap:10px;}
     .brand{font-size:1rem;gap:8px;}
@@ -371,17 +356,16 @@
     .navlinks{order:3;width:100%;overflow-x:auto;gap:22px;padding-bottom:4px;white-space:nowrap;}
     .wrap{padding:0 20px;}
     .form-row{grid-template-columns:1fr;}
-    .gallery-grid{grid-template-columns:repeat(2,1fr);}
     .videos .wrap{grid-template-columns:1fr;gap:28px;}
     .videos-cards{max-width:none;gap:14px;}
     .gallery-masonry{columns:2;}
     .area-photos .wrap{grid-template-columns:1fr 1fr;}
     .area-photos .g-sq:first-child{grid-column:span 2;aspect-ratio:16/10;}
-    .gallery-grid figure:nth-child(1){grid-column:span 2;}
   }
   @media (max-width:520px){ .page-head{min-height:440px;} }
 </style>
-
+</head>
+<body>
 <div class="nav">
   <div class="nav-inner">
     <button class="brand" data-nav="home">
@@ -532,15 +516,15 @@
       <div class="r-grid">
         <div class="r-card">
           <p>"The gîte and pool were everything we hoped for, all we needed for an amazing, relaxing escape."</p>
-          <footer>Jenny &amp; Ross, August 2020</footer>
+          <footer>Jenny &amp; Ross</footer>
         </div>
         <div class="r-card">
           <p>"Tony &amp; Gill are very friendly hosts, attentive to the needs of their guests. The gîte has everything you need."</p>
-          <footer>Lena, Patrick &amp; Ruben, August 2021</footer>
+          <footer>Lena, Patrick &amp; Ruben</footer>
         </div>
         <div class="r-card">
           <p>"You have a beautiful gîte, and you really are the perfect hosts. Thank you for a wonderful week."</p>
-          <footer>Richard, Kathleen &amp; Sophie, October 2023</footer>
+          <footer>Richard, Kathleen &amp; Sophie</footer>
         </div>
       </div>
     </div>
@@ -584,18 +568,9 @@
     </div>
   </section>
 
-  <section class="wrap residents">
-    <div class="resident-card">
-      <strong>Barney</strong>
-      <span>One of our two Shetland ponies.</span>
-    </div>
-    <div class="resident-card">
-      <strong>Gillie</strong>
-      <span>The other Shetland pony.</span>
-    </div>
-    <div class="resident-card">
-      <strong>Petrus</strong>
-      <span>Our dog.</span>
+  <section class="story-photo">
+    <div class="wrap">
+      <figure class="story-photo-frame"><img decoding="async" loading="lazy" width="1600" height="1200" src="photos/pool-and-garden.jpg" alt="The garden and pool at La Grange Montante, seen from above"></figure>
     </div>
   </section>
 
@@ -816,20 +791,25 @@
       <figure class="book-photo"><img decoding="sync" width="1400" height="1050" src="photos/entrance.jpg" alt="The stone entrance to the gîte with its wooden door and shutters"><figcaption>Come and say hello</figcaption></figure>
       </div>
 
-      <form class="form-card" onsubmit="event.preventDefault();">
+      <form class="form-card" id="enquiry" novalidate>
         <h2>Get in touch</h2>
         <div class="form-row">
-          <div class="field"><label for="fname">First name</label><input id="fname" type="text" placeholder="Jenny"></div>
-          <div class="field"><label for="lname">Last name</label><input id="lname" type="text" placeholder="Ross"></div>
+          <div class="field"><label for="fname">First name</label><input id="fname" name="first-name" type="text" autocomplete="given-name" required></div>
+          <div class="field"><label for="lname">Last name</label><input id="lname" name="last-name" type="text" autocomplete="family-name" required></div>
         </div>
         <div class="form-row">
-          <div class="field"><label for="arrive">Arrival</label><input id="arrive" type="date"></div>
-          <div class="field"><label for="depart">Departure</label><input id="depart" type="date"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Phone <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
         </div>
-        <div class="field"><label for="guests">Guests</label><input id="guests" type="number" min="1" max="4" placeholder="2"></div>
-        <div class="field"><label for="msg">Message</label><textarea id="msg" placeholder="Anything we should know, such as your arrival time."></textarea></div>
+        <div class="form-row">
+          <div class="field"><label for="arrive">Arrival</label><input id="arrive" name="arrival" type="date" required></div>
+          <div class="field"><label for="depart">Departure</label><input id="depart" name="departure" type="date" required></div>
+        </div>
+        <div class="field"><label for="guests">Guests</label><input id="guests" name="guests" type="number" min="1" max="4" placeholder="2" required></div>
+        <div class="field"><label for="msg">Message</label><textarea id="msg" name="message" placeholder="Anything we should know, such as your arrival time."></textarea></div>
         <button class="btn-primary" type="submit" style="align-self:flex-start;">Send enquiry</button>
-        <p style="font-size:0.82rem;color:var(--ink-soft);">Goes straight to info@lagrangemontante.com</p>
+        <p class="form-note">Goes straight to info@lagrangemontante.com</p>
+        <p class="form-status" role="status" aria-live="polite" hidden></p>
       </form>
     </div>
   </section>
@@ -978,31 +958,31 @@
   <div class="wrap reviews-full">
     <div class="r-card">
       <p>"The gîte and pool were everything we hoped for … all we needed for an amazing relaxing escape."</p>
-      <footer>Jenny &amp; Ross, August 2020</footer>
+      <footer>Jenny &amp; Ross</footer>
     </div>
     <div class="r-card">
       <p>"Gîte très agréable. Hôtes très attentionnés et très accueillants."</p>
-      <footer>Julien, Gregory &amp; Virginie, July 2021</footer>
+      <footer>Julien, Gregory &amp; Virginie</footer>
     </div>
     <div class="r-card">
       <p>"The gîte has everything that you need on holiday. Tony &amp; Gill are very friendly hosts, who are very attentive to the needs of their guests."</p>
-      <footer>Lena, Patrick &amp; Ruben, August 2021</footer>
+      <footer>Lena, Patrick &amp; Ruben</footer>
     </div>
     <div class="r-card">
       <p>"Très beau séjour dans La Grange Montante. Merci à Gill et Tony pour leur accueil et leur gentillesse."</p>
-      <footer>Gaëlle, Olivier &amp; Mateo, August 2021</footer>
+      <footer>Gaëlle, Olivier &amp; Mateo</footer>
     </div>
     <div class="r-card">
       <p>"The entire holiday has been fantastic. We have enjoyed your excellent hospitality and all of the facilities … especially the pool!"</p>
-      <footer>David &amp; Rebecca, August 2022</footer>
+      <footer>David &amp; Rebecca</footer>
     </div>
     <div class="r-card">
       <p>"Thank you for an amazing stay at La Grange Montante. We had an amazing time … the kids loved the pool."</p>
-      <footer>Emily, Alejandro, Annie &amp; Liam, August 2022</footer>
+      <footer>Emily, Alejandro, Annie &amp; Liam</footer>
     </div>
     <div class="r-card">
       <p>"Thank you for a wonderful week. You have a beautiful gîte, and you really are the perfect hosts!"</p>
-      <footer>Richard, Kathleen &amp; Sophie, October 2023</footer>
+      <footer>Richard, Kathleen &amp; Sophie</footer>
     </div>
   </div>
 
@@ -1075,6 +1055,18 @@
 </script>
 <script>
   (function(){
+    var f=document.getElementById('enquiry'); if(!f) return;
+    var out=f.querySelector('.form-status');
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!f.reportValidity()) return;
+      out.textContent='Thank you. This is a preview, so nothing was sent. On the live site your message goes to info@lagrangemontante.com.';
+      out.hidden=false; f.reset();
+    });
+  })();
+</script>
+<script>
+  (function(){
     var pages = document.querySelectorAll('main[data-page]');
     var ids = Array.prototype.map.call(pages, function(p){ return p.getAttribute('data-page'); });
     var titles = {home:'La Grange Montante',about:'Our story | La Grange Montante','gite-page':'The gîte | La Grange Montante',area:'Discover the area | La Grange Montante','getting-here':'Getting here | La Grange Montante',book:'How to book | La Grange Montante',gallery:'Gallery | La Grange Montante',reviews:'Guest reviews | La Grange Montante'};
@@ -1099,3 +1091,5 @@
     show(location.hash.slice(1));
   })();
 </script>
+</body>
+</html>
